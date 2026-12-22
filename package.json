@@ -1,0 +1,17 @@
+{
+  "name": "siri-llm-proxy",
+  "version": "1.1.0",
+  "description": "Zero-dependency Node.js HTTPS reverse proxy & Cloudflare Worker DoH/Relay architecture replacing iOS Siri/WritingTools/VisualIntelligence Qianwen backend with Gemini (Vertex AI + Google Search + Nano Banana 3) or DeepSeek — no iOS proxy app and no VPN required.",
+  "type": "module",
+  "license": "LicenseRef-MITNC-1.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "certs": "node scripts/generate-certs.mjs",
+    "mobileconfig": "node scripts/generate-mobileconfig.mjs",
+    "test:unit": "node --test test/unit.test.mjs",
+    "test:e2e": "node test/e2e.test.mjs"
+  }
+}

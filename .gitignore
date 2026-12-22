@@ -1,0 +1,13 @@
+# 运行时生成与敏感文件（严禁提交到仓库）
+.env
+.env.local
+certs/
+data/
+logs/
+*.mobileconfig
+*.pem
+*.key
+*.crt
+*.csr
+*.srl
+node_modules/

@@ -1,0 +1,18 @@
+[Unit]
+Description=Siri LLM Proxy (DeepSeek V4.1 Flash HTTPS Reverse Proxy + Private DoH)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/siri-llm-proxy
+EnvironmentFile=/etc/siri-llm-proxy.env
+ExecStart=/usr/bin/node /opt/siri-llm-proxy/src/index.mjs
+Restart=always
+RestartSec=3
+LimitNOFILE=65535
+StandardOutput=append:/var/log/siri-llm-proxy/systemd.log
+StandardError=append:/var/log/siri-llm-proxy/systemd.log
+
+[Install]
+WantedBy=multi-user.target
